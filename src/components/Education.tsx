@@ -74,7 +74,7 @@ export default function Education() {
               <div className="p-4 rounded-xl bg-gradient-to-r from-blue-500/10 to-purple-500/10 border border-blue-500/20 text-center font-mono">
                 <span className="text-zinc-500 text-[10px] uppercase font-bold tracking-widest block mb-0.5">Cumulative Grade Point AVG</span>
                 <span className="text-3xl font-display font-bold text-white bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
-                  7.07 / 10
+                  7.27 / 10
                 </span>
                 <p className="text-[10px] text-zinc-500 mt-1">Steady Scholastic Progression // Computer Science Track</p>
               </div>
