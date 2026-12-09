@@ -238,7 +238,7 @@ PROJECTS:\n
               <div>
                 <h5 className="text-blue-400 text-xs font-semibold uppercase tracking-wider mb-2 border-b border-white/5 pb-1">Education</h5>
                 <p className="text-slate-200">Bachelor of Technology (B.Tech) - CSE</p>
-                <p className="text-xs text-zinc-400">Expected Graduation: May 2027 | Current Semester: 6th</p>
+                <p className="text-xs text-zinc-400">Expected Graduation: May 2027 | Current Semester: 7th | Cgpa : 7.27</p>
               </div>
 
               <div>
@@ -247,7 +247,7 @@ PROJECTS:\n
                   <p><strong className="text-zinc-400">Frontend:</strong> React.js, Tailwind CSS, JavaScript, HTML, CSS</p>
                   <p><strong className="text-zinc-400">Backend:</strong> Node.js, Express.js</p>
                   <p><strong className="text-zinc-400">Database:</strong> MongoDB, MySQL</p>
-                  <p><strong className="text-zinc-400">Tools:</strong> Git, GitHub, VS Code, Vercel, Postman</p>
+                  <p><strong className="text-zinc-400">Tools:</strong> Git, GitHub, VS Code, Vercel, firebase</p>
                 </div>
               </div>
 
